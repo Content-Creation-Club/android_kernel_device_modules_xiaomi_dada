@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<manifest>
+  <remote name="github" fetch="ssh://git@github.com" />
+  <remote name="aosp" fetch="https://android.googlesource.com" />
+  <default sync-j="8" remote="aosp" revision="main-kernel-build-2024" />
+
+  <project name="Content-Creation-Club/android_kernel_common_xiaomi" path="common" remote="github" revision="thermal-class" />
+  <project name="Content-Creation-Club/android_kernel_xiaomi_sm8750" path="sm8750" remote="github" revision="sun-6.6" />
+  <project name="xiaomi-dada/android_kernel_xiaomi_sm8750-modules" path="sm8750-modules" remote="github" revision="b4e78a867ebdd3a4d340fab4446a87bf99f65a1f" upstream="lineage-24.0" />
+  <project name="xiaomi-dada/android_kernel_xiaomi_sm8750-devicetrees" path="sm8750-devicetrees" remote="github" revision="b542442ff9d1e74f6cf1f0b4bd56029725b65398" upstream="lineage-24.0" />
+  <project name="Content-Creation-Club/android_kernel_build_bazel_msm_rules" path="build/bazel_msm_rules" remote="github" revision="main">
+    <linkfile src="build.sh" dest="build.sh" />
+  </project>
+
+  <project name="kernel/build" path="build/kernel">
+    <linkfile src="kleaf/bazel.sh" dest="tools/bazel" />
+    <linkfile src="kleaf/bazel.WORKSPACE" dest="WORKSPACE" />
+    <linkfile src="kleaf/bzlmod/bazel.MODULE.bazel" dest="MODULE.bazel" />
+    <linkfile src="kleaf/bzlmod/bazel.WORKSPACE.bzlmod" dest="WORKSPACE.bzlmod" />
+  </project>
+  <project name="platform/build/bazel_common_rules" path="build/bazel_common_rules" />
+  <project name="kernel/configs" path="kernel/configs" revision="main" upstream="main" dest-branch="main" />
+  <project name="kernel/common-modules/wonder" path="common-modules/wonder" revision="144825c631d444dc7219c7affaea3e717b27df4c" upstream="android15-6.6" dest-branch="android15-6.6" />
+  <project name="kernel/common-modules/trusty" path="common-modules/trusty" />
+  <project name="platform/external/virtio-media" path="common-modules/virtio-media" />
+  <project name="kernel/common-modules/virtual-device" path="common-modules/virtual-device" revision="211d96f861e1d6061ecb6bbe6e289ce8bf144290" upstream="android15-6.6" dest-branch="android15-6.6" />
+  <project name="platform/prebuilts/clang/host/linux-x86" path="prebuilts/clang/host/linux-x86" clone-depth="1" />
+  <project name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" clone-depth="1" />
+  <project name="platform/prebuilts/build-tools" path="prebuilts/build-tools" clone-depth="1" />
+  <project name="platform/prebuilts/clang-tools" path="prebuilts/clang-tools" clone-depth="1" />
+  <project name="kernel/prebuilts/build-tools" path="prebuilts/kernel-build-tools" clone-depth="1" />
+  <project name="platform/prebuilts/rust" path="prebuilts/rust" clone-depth="1" />
+  <project name="platform/system/tools/mkbootimg" path="tools/mkbootimg" />
+  <project name="platform/prebuilts/jdk/jdk11" path="prebuilts/jdk/jdk11" clone-depth="1" />
+  <project name="toolchain/prebuilts/ndk/r26" path="prebuilts/ndk-r26" clone-depth="1" />
+  <project name="platform/external/libcap-ng" path="external/libcap-ng" />
+  <project name="platform/external/libcap" path="external/libcap" />
+  <project name="platform/external/bazel-skylib" path="external/bazel-skylib" />
+  <project name="platform/external/bazelbuild-bazel-central-registry" path="external/bazelbuild-bazel-central-registry" />
+  <project name="platform/external/bazelbuild-platforms" path="external/bazelbuild-platforms" />
+  <project name="platform/external/bazelbuild-apple_support" path="external/bazelbuild-apple_support" />
+  <project name="platform/external/bazelbuild-rules_cc" path="external/bazelbuild-rules_cc" />
+  <project name="platform/external/bazelbuild-rules_java" path="external/bazelbuild-rules_java" />
+  <project name="platform/external/bazelbuild-rules_license" path="external/bazelbuild-rules_license" />
+  <project name="platform/external/bazelbuild-rules_pkg" path="external/bazelbuild-rules_pkg" />
+  <project name="platform/external/bazelbuild-rules_python" path="external/bazelbuild-rules_python" />
+  <project name="platform/external/python/absl-py" path="external/python/absl-py" />
+  <project name="platform/external/lz4" path="external/lz4" />
+  <project name="platform/external/pigz" path="external/pigz" />
+  <project name="platform/external/toybox" path="external/toybox" />
+  <project name="platform/external/zlib" path="external/zlib" />
+  <project name="platform/external/zopfli" path="external/zopfli" />
+</manifest>
