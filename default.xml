@@ -4,7 +4,7 @@
   <remote name="aosp" fetch="https://android.googlesource.com" />
   <default sync-j="8" remote="aosp" revision="main-kernel-build-2024" />
 
-  <project name="Content-Creation-Club/android_kernel_common_xiaomi" path="common" remote="github" revision="thermal-class" />
+  <project name="Content-Creation-Club/android_kernel_common_xiaomi" path="common" remote="github" revision="main" />
   <project name="Content-Creation-Club/android_kernel_xiaomi_sm8750" path="sm8750" remote="github" revision="sun-6.6" />
   <project name="xiaomi-dada/android_kernel_xiaomi_sm8750-modules" path="sm8750-modules" remote="github" revision="b4e78a867ebdd3a4d340fab4446a87bf99f65a1f" upstream="lineage-24.0" />
   <project name="xiaomi-dada/android_kernel_xiaomi_sm8750-devicetrees" path="sm8750-devicetrees" remote="github" revision="b542442ff9d1e74f6cf1f0b4bd56029725b65398" upstream="lineage-24.0" />
